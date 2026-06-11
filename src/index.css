@@ -1,0 +1,54 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+
+.app {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  height: 100vh;
+  background: #0d0f14;
+  color: #e6e6e6;
+}
+
+.sidebar {
+  padding: 16px;
+  overflow-y: auto;
+  background: #14171f;
+  border-right: 1px solid #262b36;
+}
+.subtitle { margin: 0 0 12px; color: #7a8; font-size: 12px; }
+.sidebar hr { border: none; border-top: 1px solid #262b36; margin: 12px 0; }
+
+.viewport { position: relative; }
+.loading {
+  display: flex; align-items: center; justify-content: center;
+  height: 100%; color: #889;
+}
+
+.panel h3 { margin: 12px 0 6px; font-size: 14px; }
+.panel .note { font-size: 12px; color: #9aa; line-height: 1.6; }
+.panel .warn { font-size: 12px; color: #fc8; line-height: 1.6; }
+
+button {
+  font: inherit;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #3a4150;
+  background: #2a4cff;
+  color: #fff;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.link {
+  background: none;
+  border: none;
+  color: #7ab7ff;
+  padding: 2px 4px;
+  text-decoration: underline;
+}
+input[type='range'] { width: 100%; }
+input[type='number'], select { background: #1a1d26; color: #eee; border: 1px solid #3a4150; border-radius: 4px; padding: 4px; }
+label { font-size: 13px; }
